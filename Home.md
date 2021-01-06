@@ -1,4 +1,4 @@
-# Welcome to My Movies!
+# Welcome to Movies World!
 
 Application is Create-react-app. It's on MERN stack
 
